@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiss-quellensteuer"
+version = "0.0.1"
+description = "Swiss withholding tax (Quellensteuer) calculation from a tariff table. No dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["swiss_quellensteuer"]
